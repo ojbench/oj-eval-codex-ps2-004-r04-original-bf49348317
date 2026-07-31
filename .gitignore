@@ -1,0 +1,10 @@
+build/
+code
+.bookstore_data/
+local_runs/
+public_runs/
+/tmp/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
